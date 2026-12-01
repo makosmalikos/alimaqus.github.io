@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Alima Kussainova</title>
+  <meta name="description" content="Alima Kussainova, finance student at KIMEP University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">A<span>.</span>K</a>
+      <nav aria-label="Main menu">
+        <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero small">
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p>Two pieces of my own work from the Computer and AI Applications course at KIMEP.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <article class="project">
+          <h2>Weekly sales: a PivotTable and a recorded macro</h2>
+          <p class="meta">Week 6 practice day &middot; Excel</p>
+          <figure>
+            <a href="images/pivot-table.png"><img src="images/pivot-table.png" alt="PivotTable showing total sales by product for one week. IdeaPad Slim is highest with 5,104,000 tenge. Grand total is 10,094,200 tenge." width="620" height="610"></a>
+            <figcaption>My PivotTable: sum of sales by product for Week 3 (27 orders). Tap to open it full size.</figcaption>
+          </figure>
+          <dl class="qa">
+            <dt>The question</dt>
+            <dd>Every week a store branch sends its sales list, and someone has to summarise and format it by hand. Which product brought in the most money, and can Excel do the weekly formatting job by itself?</dd>
+            <dt>What I did</dt>
+            <dd>I built a PivotTable that adds up sales by product for one week. Then I recorded a macro to format the sheet automatically and ran it on the other weeks.</dd>
+            <dt>What I found</dt>
+            <dd>The IdeaPad Slim laptop brought in 5,104,000 of 10,094,200 tenge, about half of all sales. I also found that a recorded macro copies exact clicks: it only added borders to rows 1&ndash;11, because Excel saved the range "A1:G11" instead of "all the data".</dd>
+          </dl>
+        </article>
+
+        <article class="project">
+          <h2>Checking an AI assistant's work</h2>
+          <p class="meta">Week 11.2 classwork &middot; AI + Excel</p>
+          <figure>
+            <a href="images/sumif-check.png"><img src="images/sumif-check.png" alt="Table of orders with sales totals by city calculated with SUMIF: Almaty 5,755,000, Astana 2,635,000, Shymkent 1,780,000 tenge." width="620" height="673"></a>
+            <figcaption>My Excel check of the AI's city totals with SUMIF. Tap to open it full size.</figcaption>
+          </figure>
+          <dl class="qa">
+            <dt>The question</dt>
+            <dd>Can an AI assistant be trusted with everyday business tasks: answering a customer, summarising a supplier call and adding up sales?</dd>
+            <dt>What I did</dt>
+            <dd>I gave the AI each task first with a one-line prompt, then with a full prompt (role, task, context, format, limits). I checked its numbers myself in Excel with SUMIF.</dd>
+            <dt>What I found</dt>
+            <dd>With the short prompt, the AI promised a customer a 20% discount we could not give and listed undecided points as decisions. My SUMIF check gave Almaty 5,755,000, Astana 2,635,000 and Shymkent 1,780,000 tenge after a 320,000 return, with Medeu Architects as the top customer.</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Write to me: <a href="mailto:a.kussainova@kimep.kz">a.kussainova@kimep.kz</a></p>
+      <p>&copy; 2026 Alima Kussainova</p>
+    </div>
+  </footer>
+</body>
+</html>
