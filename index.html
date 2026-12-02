@@ -7,64 +7,76 @@
   <meta name="description" content="Alima Kussainova, finance student at KIMEP University.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
-      <a class="logo" href="index.html">A<span>.</span>K</a>
-      <nav aria-label="Main menu">
-        <ul class="menu">
+    <nav aria-label="Main menu">
+      <a class="logo" href="index.html" aria-label="Home">AK</a>
+      <ul class="menu">
         <li><a href="index.html" class="active" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="cv.html">CV</a></li>
-        </ul>
-      </nav>
-    </div>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <div class="hero">
-      <div class="wrap">
-        <h1>Alima<br><span class="mark">Kussainova</span></h1>
-        <p>Finance student at KIMEP and vice president of Global Shapers.</p>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Hi there &#128075; &middot; KIMEP University</p>
+        <h1>Alima <span>Kussainova</span></h1>
+        <p class="lead">I like checking the numbers. <mark>Finance student at KIMEP and vice president of Global Shapers.</mark></p>
+        <div class="buttons">
+          <a class="btn main" href="projects.html">See my projects &rarr;</a>
+          <a class="btn" href="cv.html">CV</a>
+        </div>
       </div>
-    </div>
 
-    <section>
-      <div class="wrap">
-       <h2>Hi, I'm Alima</h2>
-        <p>I study finance at KIMEP University. In summer 2026 I did an internship at Tech Garden, and I am vice president of the Global Shapers community. On this site you can read about me, see two pieces of my work from the Computer and AI Applications course, and find my CV.</p>
+      <div class="photo">
+        <div class="frame">
+          <span class="initials" aria-hidden="true">AK</span>
+          <!-- Put your photo in the images folder and call it photo.jpg -->
+          <img src="images/photo.jpg" alt="Photo of Alima Kussainova" onerror="this.remove()">
+        </div>
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="58" fill="#18161d"/>
+          <defs><path id="circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <text font-family="JetBrains Mono, monospace" font-size="10.5" letter-spacing="2.4" fill="#e3f7b8"><textPath href="#circle">DATA &middot; EXCEL &middot; AI &middot; KIMEP &middot; ALMATY &middot;</textPath></text>
+        </svg>
+        <span class="tag white">=SUMIF() &#10003;</span>
+        <span class="tag purple">PivotTable</span>
       </div>
     </section>
 
-    <section class="white">
-      <div class="wrap">
-        <div class="cards three">
-          <a class="card" href="about.html">
-            <h3>About me</h3>
-            <p>Who I am and what I do. <span class="arrow">&rarr;</span></p>
-          </a>
-          <a class="card pink" href="projects.html">
-            <h3>Projects</h3>
-            <p>Excel and AI work from my course. <span class="arrow">&rarr;</span></p>
-          </a>
-          <a class="card" href="cv.html">
-            <h3>CV</h3>
-            <p>Education, experience and skills. <span class="arrow">&rarr;</span></p>
-          </a>
-        </div>
-      </div>
+    <div class="strip" aria-label="Skills: Excel, PivotTables, SUMIF, Macros (VBA), Prompting AI, Checking AI">
+      <div class="track" aria-hidden="true"><span>Excel<i>&#10042;</i> PivotTables<i>&#10042;</i> SUMIF<i>&#10042;</i> Macros (VBA)<i>&#10042;</i> Prompting AI<i>&#10042;</i> Checking AI<i>&#10042;</i></span><span>Excel<i>&#10042;</i> PivotTables<i>&#10042;</i> SUMIF<i>&#10042;</i> Macros (VBA)<i>&#10042;</i> Prompting AI<i>&#10042;</i> Checking AI<i>&#10042;</i></span></div>
+    </div>
+
+    <section class="cards home-cards">
+      <a class="card" href="about.html">
+        <span class="top"><span class="num">01</span><span class="arrow">&#8599;</span></span>
+        <strong>About</strong>
+        <span class="sub">Who I am, what I study</span>
+      </a>
+      <a class="card purple" href="projects.html">
+        <span class="top"><span class="num">02</span><span class="arrow">&#8599;</span></span>
+        <strong>Projects</strong>
+        <span class="sub">Two pieces of course work</span>
+      </a>
+      <a class="card lime" href="cv.html">
+        <span class="top"><span class="num">03</span><span class="arrow">&#8599;</span></span>
+        <strong>CV</strong>
+        <span class="sub">Education and skills</span>
+      </a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Write to me: <a href="mailto:a.kussainova@kimep.kz">a.kussainova@kimep.kz</a></p>
-      <p>&copy; 2026 Alima Kussainova</p>
-    </div>
+    <p class="talk">Let&rsquo;s talk <span class="to">&rarr;</span><a href="mailto:a.kussainova@kimep.kz">a.kussainova@kimep.kz</a></p>
+    <small>&copy; 2026 Alima Kussainova</small>
   </footer>
 </body>
 </html>

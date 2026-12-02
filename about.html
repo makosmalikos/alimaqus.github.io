@@ -7,78 +7,69 @@
   <meta name="description" content="Alima Kussainova, finance student at KIMEP University.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
-      <a class="logo" href="index.html">A<span>.</span>K</a>
-      <nav aria-label="Main menu">
-        <ul class="menu">
+    <nav aria-label="Main menu">
+      <a class="logo" href="index.html" aria-label="Home">AK</a>
+      <ul class="menu">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" class="active" aria-current="page">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="cv.html">CV</a></li>
-        </ul>
-      </nav>
-    </div>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <div class="hero small">
-      <div class="wrap">
-        <h1>About me</h1>
-      </div>
-    </div>
+    <section class="page-title">
+      <p class="eyebrow">01 &middot; About</p>
+      <h1>About <span>me</span></h1>
+    </section>
 
-    <section>
-      <div class="wrap">
+    <section class="block">
+      <div class="text">
         <p>I study finance at KIMEP University. Before that, I graduated from Lyceum 134. I have an active student life.</p>
         <p>In summer 2026 I did an internship at Tech Garden. Outside of studying, I go to the gym.</p>
       </div>
     </section>
 
-    <section class="white">
-      <div class="wrap">
-        <h2>What I do</h2>
-        <div class="cards three">
-          <div class="card">
-            <h3>Vice President, Global Shapers</h3>
-            <p class="meta">World Economic Forum community</p>
-            <p>Vice president of the Global Shapers community.</p>
-          </div>
-          <div class="card pink">
-            <h3>Intern at Tech Garden</h3>
-            <p class="meta">Summer 2026</p>
-            <p>Internship at Tech Garden.</p>
-          </div>
-          <div class="card">
-            <h3>Active student at KIMEP</h3>
-            <p class="meta">Finance program</p>
-            <p>Student life next to my finance studies.</p>
-          </div>
+    <section class="block">
+      <h2>What I do</h2>
+      <div class="cards">
+        <div class="card role purple">
+          <span class="top"><span class="num">Global Shapers</span></span>
+          <strong>Vice President</strong>
+          <p class="sub">Vice president of the Global Shapers community, part of the World Economic Forum.</p>
+        </div>
+        <div class="card role lime">
+          <span class="top"><span class="num">Summer 2026</span></span>
+          <strong>Intern at Tech Garden</strong>
+          <p class="sub">Internship at Tech Garden.</p>
+        </div>
+        <div class="card role">
+          <span class="top"><span class="num">Finance program</span></span>
+          <strong>Active student at KIMEP</strong>
+          <p class="sub">Student life next to my finance studies.</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>Interests</h2>
-        <ul class="pills">
-          <li>Finance</li>
-          <li>Gym</li>
-          <li>Student life</li>
-        </ul>
-      </div>
+    <section class="block">
+      <h2>Interests</h2>
+      <ul class="pills">
+        <li class="p">Finance</li>
+        <li class="l">Gym</li>
+        <li>Student life</li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Write to me: <a href="mailto:a.kussainova@kimep.kz">a.kussainova@kimep.kz</a></p>
-      <p>&copy; 2026 Alima Kussainova</p>
-    </div>
+    <p class="talk">Let&rsquo;s talk <span class="to">&rarr;</span><a href="mailto:a.kussainova@kimep.kz">a.kussainova@kimep.kz</a></p>
+    <small>&copy; 2026 Alima Kussainova</small>
   </footer>
 </body>
 </html>
