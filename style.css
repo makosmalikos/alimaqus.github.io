@@ -382,13 +382,42 @@ a.card:hover { transform: translateY(-4px); }
   .strip .track, .ring { animation: none; }
 }
 
+.shot .hint { display: none; position: relative; font-size: 13px; color: var(--purple); margin-top: 10px; }
+
 /* ---------- phones ---------- */
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   body { font-size: 16px; }
+  main { padding: 0 16px; }
   .menu a { padding: 8px 11px; font-size: 14px; }
-  .hero { padding-top: 40px; gap: 24px; }
-  .lead { font-size: 18px; }
-  .timeline .item { grid-template-columns: 1fr; gap: 4px; }
+
+  .hero { padding-top: 36px; gap: 20px; }
+  .hero h1 { font-size: clamp(40px, 12vw, 52px); white-space: normal; }
+  .lead { font-size: 17px; margin-top: 18px; }
+  .buttons { margin-top: 24px; }
+  .btn { flex: 1 1 auto; justify-content: center; white-space: nowrap; padding: 0 20px; }
+  .photo { max-width: min(300px, 100% - 48px); margin: 30px auto 24px; }
+  .photo .initials { font-size: 96px; }
+  .ring { width: 92px; height: 92px; top: -24px; right: -14px; }
+  .strip { margin: 0 -16px; }
+
+  .home-cards { padding: 48px 0 56px; gap: 12px; }
+  .card { min-height: 0; padding: 18px 20px; }
+  .card strong { font-size: 24px; margin-top: 14px; }
+
+  .page-title { padding: 40px 0 8px; }
+  .block { padding: 28px 0; }
+  .text { font-size: 16px; }
+
+  .project { padding: 18px 16px 22px; border-radius: 22px; gap: 22px; }
+  .shot::before { inset: 10px -6px -6px 10px; }
+  .shot .scroll { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 14px; }
+  .shot .scroll img { width: 640px; max-width: none; }
+  .shot .scroll.narrow img { width: 100%; max-width: 400px; }
+  .shot .hint { display: block; }
+
+  .timeline .item { grid-template-columns: 1fr; gap: 4px; padding: 16px 18px; }
+
+  .site-footer { width: calc(100% - 32px); margin: 16px auto; padding: 22px 20px; }
   .site-footer .talk { font-size: 20px; }
   .site-footer .talk a { display: block; margin-top: 4px; }
   .site-footer .talk .to { display: none; }
