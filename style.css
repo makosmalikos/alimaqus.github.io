@@ -411,7 +411,7 @@ a.card:hover { transform: translateY(-4px); }
   .project { padding: 18px 16px 22px; border-radius: 22px; gap: 22px; }
   .shot::before { inset: 10px -6px -6px 10px; }
   .shot .scroll { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 14px; }
-  .shot .scroll img { width: 640px; max-width: none; }
+  .shot .scroll img { width: 600px; max-width: none; }
   .shot .scroll.narrow img { width: 100%; max-width: 400px; }
   .shot .hint { display: block; }
 
